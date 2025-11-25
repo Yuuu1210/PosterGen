@@ -1,0 +1,7 @@
+/__pycache__/
+/venv_py311/
+/.vscode/
+/data/
+/experiments/
+/manuscript/
+settings.py
